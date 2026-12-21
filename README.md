@@ -23,3 +23,5 @@ python sales_input.py
 - Collect multiple sales records
 - Validate user input
 - Generate CSV files
+
+Version 2: Input Discount percentage from user and validate if it is between 0 and 100
