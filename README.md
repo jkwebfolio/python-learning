@@ -1,27 +1,35 @@
-# python-learning
-Small python projects
+# Python Learning Projects
 
-## Project 1: Sales Input and Output
+A practical learning journey focused on Python programming and data analytics through real-world business scenarios.
 
-### Objective
-Create a simple Python program that collects
-sales information from the user and displays
-a sales summary.
+**Explore. Build. Analyze. Automate.**
 
-### Concepts Covered
-- User input using input()
-- Display output using print()
-- Variables
-- Data types: string, integer and float
-- Basic mathematical calculations
+## Projects
 
-### How to Run
+### Project 1 – Ecommerce Order Revenue Calculator
 
-python sales_input.py
+A beginner Python project that captures order information and calculates sales revenue, including discount calculations and validation.
 
-### Future Improvements
-- Collect multiple sales records
-- Validate user input
-- Generate CSV files
+**Concepts:** Variables, user input, data types, arithmetic operations, conditional statements and validation.
 
-Version 2: Input Discount percentage from user and validate if it is between 0 and 100
+[View Project 1](project-01-sales-input/)
+
+### Project 2 – Exploratory Data Analysis of Ecommerce Orders
+
+Exploring a sample ecommerce dataset using Python to inspect records, identify unique products and calculate sales performance metrics.
+
+**Concepts:** Lists, dictionaries, indexing, loops, iteration, sets, aggregation and Average Order Value (AOV).
+
+[View Project 2](project-02-ecommerce-eda/)
+
+## Learning Focus
+
+- Python fundamentals
+- Data exploration and analysis
+- Data quality and cleaning
+- SQL and database querying
+- Business intelligence and analytics
+
+## About
+
+This repository documents my practical learning journey as I build Python and data analytics skills through small, business-focused projects.
