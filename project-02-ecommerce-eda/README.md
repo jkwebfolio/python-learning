@@ -64,4 +64,4 @@ Through this project, I practised using Python to explore structured ecommerce d
 Future projects will explore more advanced data analysis techniques, including data quality checks, missing value identification, duplicate detection, and data cleaning.
 
 ## Author
-AB Data Science – Explore. Build. Analyse. Automate.
+JK Data Science – Explore. Build. Analyse. Automate.
