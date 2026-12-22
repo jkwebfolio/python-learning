@@ -1,0 +1,7 @@
+order_id,product,quantity,price,quantity_valid
+ORD001,Laptop,2,1200,True
+ORD002,Mouse,3,25,True
+ORD003,Keyboard,1,75,True
+ORD004,,2,300,True
+ORD004,Monitor,1,450,True
+ORD006,Mouse,-1,25,False
